@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LuchCodeDev | Rubén López</title>
+  <meta name="description" content="Portafolio de Rubén López, estudiante de Ingeniería de Sistemas y desarrollador de software.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/devicon@2.16.0/devicon.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============ ENCABEZADO ============ -->
+  <header class="header contenedor">
+    <a href="#inicio" class="logo">
+      <span class="logo__nombre">LuchCodeDev</span>
+      <span class="logo__rol">Developer</span>
+    </a>
+
+    <nav class="nav" aria-label="Principal">
+      <a href="#trabajos">Trabajos</a>
+      <a href="#acerca">Acerca de</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <button class="tema" id="btnTema" type="button" aria-label="Cambiar entre tema claro y oscuro">
+      <span class="tema__opcion tema__sol" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><g stroke-width="2" stroke-linecap="round"><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg>
+      </span>
+      <span class="tema__opcion tema__luna" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      </span>
+    </button>
+  </header>
+
+  <main id="inicio">
+
+    <!-- ============ HERO ============ -->
+    <section class="contenedor">
+      <div class="hero">
+        <div class="hero__fondos" aria-hidden="true"><span class="hero__fondo hero__fondo--1"></span><span class="hero__fondo hero__fondo--2"></span></div>
+        <div class="hero__texto">
+          <h1>¡Hola!<br>Soy Rubén López</h1>
+          <p>Estudiante de Ingeniería de Sistemas y desarrollador de software apasionado por crear soluciones tecnológicas, explorar nuevas herramientas y comprender cómo funciona cada pieza detrás del desarrollo de software.</p>
+          <div class="hero__botones">
+            <a href="#trabajos" class="btn btn--oscuro">
+              Ver Trabajos
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3c3.5 0 6 .6 7 1-.4 1-1 3.5-1 7l-6 6-6-6 6-8zm1.5 5.5a1.5 1.5 0 1 0 0-.01zM7 13l4 4-3 3-1-3-3-1 3-3zM5 17l2 2-3 2 1-4z"/></svg>
+            </a>
+            <a href="#contacto" class="btn btn--rojo">
+              Mandame un mensaje
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.3 1.2 4.4 3.2 5.8L4.5 21l4.6-2.4c.9.2 1.9.4 2.9.4 5.5 0 10-3.6 10-8s-4.5-8-10-8zM7 9.5h10v1.6H7zm0 3h7v1.6H7z"/></svg>
+            </a>
+          </div>
+          <div class="hero__github">
+            <a href="https://github.com/LuchCodeDev" class="btn btn--github" target="_blank" rel="noopener">
+              Ver perfil de GitHub
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.6.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONOCIMIENTOS ============ -->
+    <section class="seccion contenedor" id="conocimientos">
+      <div class="titulo">
+        <h2>Conocimientos</h2>
+        <p>Estas son las tecnologías y herramientas con las que he trabajado durante mi formación académica y el desarrollo de proyectos personales.</p>
+      </div>
+
+      <ul class="skills">
+        <li title="Git y GitHub"><i class="devicon-git-plain colored"></i><i class="devicon-github-original"></i><span>GitHub</span></li>
+        <li title="Java"><i class="devicon-java-plain colored"></i><span>Java</span></li>
+        <li title="C#"><i class="devicon-csharp-plain colored"></i><span>C#</span></li>
+        <li title="Python"><i class="devicon-python-plain colored"></i><span>Python</span></li>
+        <li title="Linux"><i class="devicon-linux-plain"></i><span>Linux</span></li>
+        <li title="HTML, CSS y JavaScript"><i class="devicon-html5-plain colored"></i><i class="devicon-css3-plain colored"></i><i class="devicon-javascript-plain colored"></i></li>
+        <li title="Spring Boot"><i class="devicon-spring-original colored"></i><span>Spring Boot</span></li>
+        <li title="ASP.NET Core"><i class="devicon-dotnetcore-plain colored"></i><span>.NET</span></li>
+        <li title="MySQL"><i class="devicon-mysql-plain colored"></i><span>MySQL</span></li>
+        <li title="SQL Server"><i class="devicon-microsoftsqlserver-plain colored"></i><span>SQL Server</span></li>
+      </ul>
+    </section>
+
+    <!-- ============ MIS TRABAJOS ============ -->
+    <section class="seccion contenedor" id="trabajos">
+      <div class="titulo">
+        <h2>Mis trabajos</h2>
+        <p>Cada proyecto representa una oportunidad para aprender, experimentar y llevar ideas a la realidad. Aquí encontrarás algunos de mis proyectos académicos y personales, junto con las tecnologías que utilicé para desarrollarlos.</p>
+      </div>
+
+      <div class="filtros" role="group" aria-label="Filtrar proyectos">
+        <button type="button" class="filtro activo" data-filtro="todos">Todos</button>
+        <button type="button" class="filtro" data-filtro="universidad">Proyectos Universitarios</button>
+        <button type="button" class="filtro" data-filtro="personal">Proyecto Personales</button>
+        <button type="button" class="filtro" data-filtro="linux">Proyectos linux</button>
+        <button type="button" class="filtro" data-filtro="web">Desarrollo Web</button>
+      </div>
+
+      <div class="proyectos">
+        <article class="proyecto" data-categoria="personal linux">
+          <a class="portada" href="https://github.com/LuchCodeDev/GRUB-MINIMO" target="_blank" rel="noopener" style="--c1:#0f172a;--c2:#334155" aria-label="Abrir GRUB Mínimo en GitHub">
+            <img src="IMAGENESP-PROYECTOS/GRUB-MINIMO/vista-previa.png" alt="Captura de GRUB Mínimo" loading="lazy">
+            <span class="portada__iconos" aria-hidden="true"><i class="devicon-bash-plain"></i><i class="devicon-python-plain colored"></i></span>
+            <span class="portada__repo">GRUB-MINIMO</span>
+          </a>
+          <div class="proyecto__info">
+            <div><h3>GRUB Mínimo</h3><p>Bash · Python</p></div>
+            <a href="https://github.com/LuchCodeDev/GRUB-MINIMO" target="_blank" rel="noopener" class="proyecto__link" aria-label="Ver GRUB Mínimo en GitHub"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+          <p class="proyecto__desc">Tema minimalista para el menú de arranque GRUB de Kubuntu con arranque dual, con iconos por sistema operativo.</p>
+        </article>
+        <article class="proyecto" data-categoria="personal linux">
+          <a class="portada" href="https://github.com/LuchCodeDev/M-I-N-I-M-O" target="_blank" rel="noopener" style="--c1:#1e293b;--c2:#1d4ed8" aria-label="Abrir M-I-N-I-M-O en GitHub">
+            <img src="IMAGENESP-PROYECTOS/M-I-N-I-M-O/26-reconfigurar-aviso-dolphin.png" alt="Captura de M-I-N-I-M-O" loading="lazy">
+            <span class="portada__iconos" aria-hidden="true"><i class="devicon-kdeneon-plain"></i><i class="devicon-bash-plain"></i></span>
+            <span class="portada__repo">M-I-N-I-M-O</span>
+          </a>
+          <div class="proyecto__info">
+            <div><h3>M-I-N-I-M-O</h3><p>Bash · QML</p></div>
+            <a href="https://github.com/LuchCodeDev/M-I-N-I-M-O" target="_blank" rel="noopener" class="proyecto__link" aria-label="Ver M-I-N-I-M-O en GitHub"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+          <p class="proyecto__desc">Tema minimalista para KDE Plasma 6 con un asistente en la terminal que configura colores, íconos, fondo y Konsole.</p>
+        </article>
+        <article class="proyecto" data-categoria="personal linux web">
+          <a class="portada" href="https://github.com/LuchCodeDev/GUIA_LINUX" target="_blank" rel="noopener" style="--c1:#111827;--c2:#b45309" aria-label="Abrir Guía Linux en GitHub">
+            <img src="IMAGENESP-PROYECTOS/GUIA-LINUX/Captura%20de%20pantalla_20261205_172109.png" alt="Captura de Guía Linux" loading="lazy">
+            <span class="portada__iconos" aria-hidden="true"><i class="devicon-linux-plain"></i><i class="devicon-html5-plain colored"></i></span>
+            <span class="portada__repo">GUIA_LINUX</span>
+          </a>
+          <div class="proyecto__info">
+            <div><h3>Guía Linux</h3><p>HTML · CSS · JS</p></div>
+            <a href="https://github.com/LuchCodeDev/GUIA_LINUX" target="_blank" rel="noopener" class="proyecto__link" aria-label="Ver Guía Linux en GitHub"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+          <p class="proyecto__desc">Guía web para aprender a usar Linux.</p>
+        </article>
+        <article class="proyecto" data-categoria="personal web">
+          <a class="portada" href="https://github.com/LuchCodeDev/Ingles_WEB" target="_blank" rel="noopener" style="--c1:#1e1b4b;--c2:#be123c" aria-label="Abrir Inglés Web IA en GitHub">
+            <span class="portada__iconos" aria-hidden="true"><i class="devicon-javascript-plain colored"></i><i class="devicon-css3-plain colored"></i></span>
+            <span class="portada__repo">Ingles_WEB</span>
+          </a>
+          <div class="proyecto__info">
+            <div><h3>Inglés Web IA</h3><p>JavaScript · HTML · CSS</p></div>
+            <a href="https://github.com/LuchCodeDev/Ingles_WEB" target="_blank" rel="noopener" class="proyecto__link" aria-label="Ver Inglés Web IA en GitHub"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+          <p class="proyecto__desc">Aplicación web para practicar inglés con apoyo de inteligencia artificial.</p>
+        </article>
+        <article class="proyecto" data-categoria="personal linux">
+          <a class="portada" href="https://github.com/LuchCodeDev/My_Workbench_TUI" target="_blank" rel="noopener" style="--c1:#0b1f1a;--c2:#047857" aria-label="Abrir My Workbench TUI en GitHub">
+            <img src="IMAGENESP-PROYECTOS/capturas_My_Workbench_TUI/03_consulta_agrupada.png" alt="Captura de My Workbench TUI" loading="lazy">
+            <span class="portada__iconos" aria-hidden="true"><i class="devicon-python-plain colored"></i><i class="devicon-mysql-plain colored"></i></span>
+            <span class="portada__repo">My_Workbench_TUI</span>
+          </a>
+          <div class="proyecto__info">
+            <div><h3>My Workbench TUI</h3><p>Python · Textual · MySQL</p></div>
+            <a href="https://github.com/LuchCodeDev/My_Workbench_TUI" target="_blank" rel="noopener" class="proyecto__link" aria-label="Ver My Workbench TUI en GitHub"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+          <p class="proyecto__desc">Aplicación de terminal en Python para trabajar con bases de datos MySQL.</p>
+        </article>
+        <article class="proyecto" data-categoria="personal web">
+          <a class="portada" href="https://github.com/LuchCodeDev/SISTEMA-INGLES-DESDE-CERO" target="_blank" rel="noopener" style="--c1:#172554;--c2:#0e7490" aria-label="Abrir Inglés desde cero en GitHub">
+            <img src="IMAGENESP-PROYECTOS/ingles-desde-cero/Captura%20de%20pantalla_20261205_172532.png" alt="Captura de Inglés desde cero" loading="lazy">
+            <span class="portada__iconos" aria-hidden="true"><i class="devicon-html5-plain colored"></i><i class="devicon-javascript-plain colored"></i></span>
+            <span class="portada__repo">SISTEMA-INGLES-DESDE-CERO</span>
+          </a>
+          <div class="proyecto__info">
+            <div><h3>Inglés desde cero</h3><p>HTML · CSS · JavaScript</p></div>
+            <a href="https://github.com/LuchCodeDev/SISTEMA-INGLES-DESDE-CERO" target="_blank" rel="noopener" class="proyecto__link" aria-label="Ver Inglés desde cero en GitHub"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+          <p class="proyecto__desc">Curso interactivo de inglés desde cero en la web, hecho sin frameworks.</p>
+        </article>
+        <article class="proyecto" data-categoria="universidad web">
+          <div class="portada portada--privado" style="--c1:#2a0f1f;--c2:#be185d">
+            <img src="IMAGENESP-PROYECTOS/SALON-DE-BELLEZA/Captura%20de%20pantalla_20261205_173423.png" alt="Captura de Sistema salón de belleza" loading="lazy">
+            <span class="portada__iconos" aria-hidden="true"><i class="devicon-java-plain colored"></i><i class="devicon-docker-plain colored"></i></span>
+            <span class="portada__repo">Sistema-salon-belleza</span>
+            <span class="candado"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zm2 0h6V7a3 3 0 0 0-6 0z"/></svg>Privado</span>
+          </div>
+          <div class="proyecto__info">
+            <div><h3>Sistema salón de belleza</h3><p>Java · JavaScript · Docker</p></div>
+            <span class="proyecto__link proyecto__link--privado" title="Repositorio privado"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zm2 0h6V7a3 3 0 0 0-6 0z"/></svg></span>
+          </div>
+          <p class="proyecto__desc">Sistema web para la gestión de un salón de belleza.</p>
+          <p class="privado"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zm2 0h6V7a3 3 0 0 0-6 0z"/></svg>Repositorio privado: el código no se puede ver públicamente.</p>
+        </article>
+        <article class="proyecto" data-categoria="universidad">
+          <div class="portada portada--privado" style="--c1:#1f1030;--c2:#7c3aed">
+            <img src="IMAGENESP-PROYECTOS/SALON-DE-BELLEZA/Captura%20de%20pantalla_20261205_173423.png" alt="Captura de Salón de belleza Desktop" loading="lazy">
+            <span class="portada__iconos" aria-hidden="true"><i class="devicon-c-plain colored"></i><i class="devicon-java-plain colored"></i></span>
+            <span class="portada__repo">Sistema-salon-belleza-DESKTOP</span>
+            <span class="candado"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zm2 0h6V7a3 3 0 0 0-6 0z"/></svg>Privado</span>
+          </div>
+          <div class="proyecto__info">
+            <div><h3>Salón de belleza Desktop</h3><p>C · Java · C++</p></div>
+            <span class="proyecto__link proyecto__link--privado" title="Repositorio privado"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zm2 0h6V7a3 3 0 0 0-6 0z"/></svg></span>
+          </div>
+          <p class="proyecto__desc">Versión de escritorio del sistema para salón de belleza, con instalador.</p>
+          <p class="privado"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zm2 0h6V7a3 3 0 0 0-6 0z"/></svg>Repositorio privado: el código no se puede ver públicamente.</p>
+        </article>
+        <article class="proyecto" data-categoria="universidad web">
+          <div class="portada portada--privado" style="--c1:#111111;--c2:#e03a3a">
+            <img src="IMAGENESP-PROYECTOS/MAEMUKI/Captura%20de%20pantalla_20261205_165704.png" alt="Captura de Maemuki Dojo" loading="lazy">
+            <span class="portada__iconos" aria-hidden="true"><i class="devicon-csharp-plain colored"></i></span>
+            <span class="portada__repo">Maemuki-dojo</span>
+            <span class="candado"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zm2 0h6V7a3 3 0 0 0-6 0z"/></svg>Privado</span>
+          </div>
+          <div class="proyecto__info">
+            <div><h3>Maemuki Dojo</h3><p>C# · Proyecto grupal</p></div>
+            <span class="proyecto__link proyecto__link--privado" title="Repositorio privado"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zm2 0h6V7a3 3 0 0 0-6 0z"/></svg></span>
+          </div>
+          <p class="proyecto__desc">Sistema de administración de una academia de karate. Desarrollado en grupo.</p>
+          <p class="privado"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zm2 0h6V7a3 3 0 0 0-6 0z"/></svg>Repositorio privado: el código no se puede ver públicamente.</p>
+        </article>
+      </div>
+      <p class="vacio" id="vacio" hidden>Aún no hay proyectos en esta categoría.</p>
+    </section>
+
+    <!-- ============ ACERCA DE MI ============ -->
+    <section class="seccion contenedor acerca" id="acerca">
+      <div class="acerca__fotos">
+        <figure class="marco marco--grande"><img src="img/perfil.jpg" alt="Rubén López con una cámara en la calle"></figure>
+        <figure class="marco marco--chico"><img src="img/trabajo.jpg" alt="Persona programando en una laptop"></figure>
+      </div>
+      <div class="acerca__texto">
+        <span class="etiqueta">Acerca de mí</span>
+        <h2>Soy Rubén Armando López Luch</h2>
+        <p>¡Hola! Soy Rubén Armando López Luch, estudiante de Ingeniería de Sistemas y apasionado por la tecnología y el desarrollo de software.</p>
+        <p>Me gusta comprender cómo funcionan las cosas detrás de cada sistema, explorar nuevas tecnologías e investigar cómo se construyen las soluciones informáticas.</p>
+        <p>Disfruto imaginar nuevas ideas de software y convertirlas en proyectos reales. Me interesa tanto el desarrollo de aplicaciones como la exploración de sistemas operativos, herramientas de desarrollo y tecnologías que me permitan seguir aprendiendo.</p>
+        <p>Me considero una persona autodidacta, analítica y curiosa, que disfruta enfrentarse a nuevos retos, investigar problemas y encontrar soluciones.</p>
+        <a href="#contacto" class="btn btn--rojo">
+          Mandame un mensaje
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.3 1.2 4.4 3.2 5.8L4.5 21l4.6-2.4c.9.2 1.9.4 2.9.4 5.5 0 10-3.6 10-8s-4.5-8-10-8zM7 9.5h10v1.6H7zm0 3h7v1.6H7z"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ APTITUDES ============ -->
+    <section class="contenedor aptitudes" aria-labelledby="tituloAptitudes">
+      <h2 id="tituloAptitudes">Mis aptitudes como profesional</h2>
+      <ul>
+        <li><strong>Pensamiento analítico</strong><span>Me gusta comprender los problemas y analizar diferentes alternativas antes de tomar decisiones.</span></li>
+        <li><strong>Resolución de problemas</strong><span>Disfruto investigar, experimentar y encontrar soluciones por cuenta propia.</span></li>
+        <li><strong>Aprendizaje autónomo</strong><span>Tengo iniciativa para aprender nuevas tecnologías y ampliar mis conocimientos.</span></li>
+        <li><strong>Planificación y organización</strong><span>Prefiero analizar y estructurar las tareas antes de comenzar un proyecto.</span></li>
+        <li><strong>Trabajo individual y colaborativo</strong><span>Puedo desenvolverme de manera independiente y trabajar en equipo.</span></li>
+        <li><strong>Adaptabilidad tecnológica</strong><span>Tengo disposición para explorar nuevas herramientas, lenguajes y entornos de desarrollo.</span></li>
+      </ul>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="seccion contenedor" id="contacto">
+      <div class="titulo">
+        <h2>¡Hablemos!</h2>
+        <p>¿Tienes una idea, un proyecto o una oportunidad profesional?</p>
+        <p class="titulo__extra">Estoy abierto a conocer nuevos desafíos, colaborar en proyectos y seguir creciendo en el mundo de la tecnología. ¡No dudes en contactarme!</p>
+      </div>
+
+      <form class="form" id="formContacto">
+        <div class="campo">
+          <label for="nombre">Nombre:</label>
+          <input id="nombre" name="nombre" type="text" placeholder="Jhon Doe" required>
+        </div>
+        <div class="campo">
+          <label for="correo">Correo:</label>
+          <input id="correo" name="correo" type="email" placeholder="jhondoe@correo.com" required>
+        </div>
+        <div class="campo campo--completo">
+          <label for="mensaje">Mensaje:</label>
+          <textarea id="mensaje" name="mensaje" rows="4" placeholder="Jhon Doe" required></textarea>
+        </div>
+        <button type="submit" class="btn btn--rojo form__enviar">
+          Mandame un mensaje
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.3 1.2 4.4 3.2 5.8L4.5 21l4.6-2.4c.9.2 1.9.4 2.9.4 5.5 0 10-3.6 10-8s-4.5-8-10-8zM7 9.5h10v1.6H7zm0 3h7v1.6H7z"/></svg>
+        </button>
+        <p class="form__aviso" id="aviso" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer contenedor">
+    <p>© 2026 LuchCodeDev · Rubén López</p>
+  </footer>
+
+  <!-- ============ VISOR DE IMÁGENES ============ -->
+  <dialog class="visor" id="visor" aria-labelledby="visorTitulo">
+    <button class="visor__cerrar" id="visorCerrar" type="button" aria-label="Cerrar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <img class="visor__img" id="visorImg" src="data:," alt="">
+    <div class="visor__pie">
+      <div>
+        <h3 id="visorTitulo"></h3>
+        <p id="visorTech"></p>
+      </div>
+      <a id="visorLink" class="btn btn--rojo" href="#" target="_blank" rel="noopener">Ir al repositorio <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.6.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg></a>
+      <p id="visorPrivado" class="privado" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zm2 0h6V7a3 3 0 0 0-6 0z"/></svg>Repositorio privado: el código no se puede ver públicamente.</p>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
